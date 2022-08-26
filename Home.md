@@ -1,3 +1,3 @@
 Welcome to the NACLI wiki!
 
-[Resources](ads)
+[Resources](https://github.com/Jajaho/NACLI/wiki/Recources)
