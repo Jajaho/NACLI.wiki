@@ -1,2 +1,3 @@
 * [CLI Guidelines](https://clig.dev/#guidelines)
-* [Graphviz](http://www.graphviz.org/)
+* [Graphviz - Graph visualization](http://www.graphviz.org/)
+* [TextIO - Interactive Console Input Reader](https://text-io.beryx.org/releases/latest/#getting_started)
