@@ -3,3 +3,4 @@
 * [TextIO - Interactive Console Input Reader](https://text-io.beryx.org/releases/latest/#getting_started)
 * [Spice Netlist Guide](https://www.cpp.edu/~prnelson/courses/ece220/220-spice-notes.pdf)
 * [Picocli, GraalVM and Gradle tutorial](https://mitch-seymour.medium.com/building-native-java-clis-with-graalvm-picocli-and-gradle-2e8a8388d70d)
+* [Native Image Compatibility and Optimization Guide](https://docs.oracle.com/en/graalvm/enterprise/20/docs/reference-manual/native-image/Limitations/)
