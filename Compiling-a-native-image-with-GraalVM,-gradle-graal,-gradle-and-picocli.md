@@ -31,7 +31,7 @@ annotation processor can be enabled by adding the following code to the gradle.b
     //annotationProcessor 'info.picocli:picocli-codegen:4.6.3'
 }`
 
-Issues:
+## Issues:
 * However, when using the annotation processor the graal compiler is able to make a native image without fallback which also executes. But certain commands that work when compiling with a SDK (e.g. with a fallback image) lead to a runtime error. See the error-log below:
 `org.jgrapht.util.SupplierException: org.jajaho.data.Edge.<init>()
         at org.jgrapht.util.SupplierUtil.lambda$getThrowingSupplier$4942be5b$1(SupplierUtil.java:94)
@@ -60,6 +60,6 @@ Caused by: java.lang.NoSuchMethodException: org.jajaho.data.Edge.<init>()
         ... 11 more
 `
 
-Sources:
+## Sources:
 * More information on compability with native image, see: [Native Image Compatibility and Optimization Guide](https://docs.oracle.com/en/graalvm/enterprise/20/docs/reference-manual/native-image/Limitations/)
 * A good (but lacking) quick-start guide, see: [Building native Java CLIs with GraalVM, Picocli, and Gradle by Mich Seymour](https://mitch-seymour.medium.com/building-native-java-clis-with-graalvm-picocli-and-gradle-2e8a8388d70d)
