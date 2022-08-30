@@ -5,3 +5,4 @@
 * [Picocli, GraalVM and Gradle tutorial](https://mitch-seymour.medium.com/building-native-java-clis-with-graalvm-picocli-and-gradle-2e8a8388d70d)
 * [Native Image Compatibility and Optimization Guide](https://docs.oracle.com/en/graalvm/enterprise/20/docs/reference-manual/native-image/Limitations/)
 * [Picocli Codegen for GraalVM native image configs](https://github.com/remkop/picocli/tree/main/picocli-codegen)
+* [Gradle plugin for GraalVM by the GraalVM team](https://graalvm.github.io/native-build-tools/0.9.4/gradle-plugin.html)
